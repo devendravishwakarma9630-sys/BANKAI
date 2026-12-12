@@ -1,0 +1,258 @@
+/* ==========================================
+   BANKAI - PROFESSIONAL TRANSACTION TABLE
+========================================== */
+
+.transaction-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.transaction-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+
+/* Table Header */
+
+.transaction-table thead {
+  background: #f8fafc;
+}
+
+.transaction-table th {
+  padding: 18px 16px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+
+/* Table Records */
+
+.transaction-table td {
+  padding: 18px 16px;
+  color: #334155;
+  font-size: 14px;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.transaction-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.transaction-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.transaction-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* Transaction Name */
+
+.table-transaction-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.table-transaction-name strong {
+  display: block;
+  color: #172033;
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.table-transaction-name small {
+  display: block;
+  color: #94a3b8;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+
+/* Transaction Icons */
+
+.transaction-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.transaction-icon.income {
+  background: #dcfce7;
+  color: #059669;
+}
+
+.transaction-icon.expense {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+
+/* Transaction Type */
+
+.transaction-type {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.transaction-type.income {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.transaction-type.expense {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+
+/* Transaction Amount */
+
+.transaction-table .income-amount {
+  color: #059669;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.transaction-table .expense-amount {
+  color: #dc2626;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+
+/* Action Buttons */
+
+.table-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.table-edit-button,
+.table-delete-button {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.table-edit-button {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.table-edit-button:hover:not(:disabled) {
+  background: #4f46e5;
+  color: #ffffff;
+}
+
+.table-delete-button {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.table-delete-button:hover:not(:disabled) {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.table-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.table-actions button:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 3px;
+}
+
+
+/* Empty State */
+
+.table-empty {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 30px;
+  text-align: center;
+  color: #64748b;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 14px;
+}
+
+.table-empty svg {
+  color: #94a3b8;
+}
+
+.table-empty h3 {
+  color: #334155;
+  margin: 0;
+  font-size: 17px;
+}
+
+.table-empty p {
+  margin: 0;
+  font-size: 13px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+  .transaction-table th,
+  .transaction-table td {
+    padding: 12px;
+    font-size: 12px;
+  }
+
+  .transaction-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .table-transaction-name {
+    gap: 8px;
+  }
+
+  .table-transaction-name strong {
+    font-size: 12px;
+  }
+
+  .table-edit-button,
+  .table-delete-button {
+    width: 44px;
+    height: 44px;
+  }
+
+}

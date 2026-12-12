@@ -1,0 +1,41 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Database
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+
+# Frontend dependencies and build
+node_modules/
+dist/
+.vite/
+
+# Private receipts and backups
+uploads/
+receipts/
+backups/
+*.pdf
+*.bak
+*.backup
+
+# Logs and editor settings
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
